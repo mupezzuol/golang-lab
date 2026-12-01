@@ -1,0 +1,41 @@
+# Binaries
+/bin/
+/dist/
+/app
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries and coverage output
+*.test
+*.out
+coverage.*
+*.coverprofile
+profile.cov
+
+# Profiling
+*.prof
+*.pprof
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Vendored dependencies (uncomment if you don't commit vendor/)
+# vendor/
+
+# Environment files
+.env
+.env.*
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
